@@ -117,6 +117,7 @@ async function runRender(params: {
 
     formatArgs = {
       format:
+        `bestvideo[vcodec^=avc1][${dim}<=${qualityStr}]+bestaudio/` +
         `bestvideo[${dim}<=${qualityStr}]+bestaudio/` +
         `best[${dim}<=${qualityStr}]/best`,
       mergeOutputFormat: "mp4",
