@@ -27,7 +27,7 @@ export default defineNuxtConfig({
           content:
             'social media downloader, video downloader, youtube downloader, tiktok downloader, instagram video download, threads video downloader, soundcloud downloader, free video download, no watermark, music downloader',
         },
-        { name: 'author', content: 'Enpii Studio' },
+        { name: 'author', content: 'PT ENPII DIGITAL STUDIO' },
         { name: 'robots', content: 'index, follow' },
         { name: 'theme-color', content: '#3D348B' },
 

@@ -55,3 +55,4 @@ Opsi terbaik:
 ## 📄 Lisensi
 
 © 2026 ENMD. All rights reserved.
+ENMD adalah produk dari **Enpii Studio**, yang berada di bawah naungan **PT ENPII DIGITAL STUDIO**.

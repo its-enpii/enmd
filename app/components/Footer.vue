@@ -22,7 +22,7 @@ import { Heart } from "lucide-vue-next";
           >
         </div>
         <p class="text-xs text-gray-500 font-medium tracking-wide">
-          © 2026 ENMD. All rights reserved.
+          © 2026 ENMD. All rights reserved. A product of PT ENPII DIGITAL STUDIO.
         </p>
       </div>
 
